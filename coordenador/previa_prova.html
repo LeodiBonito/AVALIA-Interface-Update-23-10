@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coordenador - Prévia da Prova</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body class="coordinator-layout">
+
+    <header class="coordinator-navbar">
+        <h2>Tela Coordenador - Montar Prova - prévia de prova</h2>
+
+        <nav>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="cadastro_questoes.html"><span class="material-icons">description</span> Cadastro de Questão</a>
+                </li>
+                <li class="nav-item active">
+                    <a href="#"><span class="material-icons">add</span> Montar Prova</a>
+                </li>
+                <li class="nav-item">
+                    <a href="banco_provas.html"><span class="material-icons">folder_open</span> Banco de Prova</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gerenciar_questoes.html"><span class="material-icons">search</span> Gerenciar Questões</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gerenciar_usuarios.html"><span class="material-icons">group</span> Gerenciar Usuários</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="user-profile">
+            <img src="../img/user-avatar.jpg" alt="Avatar">
+            <a href="#" class="logout-link">Log-out</a>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="preview-container">
+            <div class="preview-card">
+                <h1 class="preview-title">Prévia da prova montada</h1>
+                
+                <!-- Cabeçalho da Prova -->
+                <div class="test-header">
+                    <div class="logos-section">
+                        <div class="logo-left">
+                            <span class="logo-text">CPS</span>
+                        </div>
+                        <div class="logo-right">
+                            <span class="logo-text">SÃO PAULO GOVERNO DO ESTADO</span>
+                            <span class="course-text">Análise e Desenvolvimento de Sistemas</span>
+                        </div>
+                    </div>
+                    
+                    <div class="test-info-grid">
+                        <div class="info-field">
+                            <label>Professor</label>
+                            <input type="text" class="preview-input" value="Jadir Custódio Mendonça" readonly>
+                        </div>
+                        <div class="info-field">
+                            <label>Disciplina</label>
+                            <input type="text" class="preview-input" value="Laboratório de Engenharia de Software" readonly>
+                        </div>
+                        <div class="info-field">
+                            <label>Nome</label>
+                            <input type="text" class="preview-input" value="Teste" readonly>
+                        </div>
+                        <div class="info-field">
+                            <label>Data</label>
+                            <input type="text" class="preview-input" value="08/05/2025" readonly>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Questões -->
+                <div class="questions-section">
+                    <div class="question-item">
+                        <h3 class="question-number">1. Como funciona o modelo de arquitetura em espiral?</h3>
+                        <div class="alternatives">
+                            <div class="alternative">
+                                <span class="alternative-letter">a)</span>
+                                <span class="alternative-text">teste</span>
+                            </div>
+                            <div class="alternative">
+                                <span class="alternative-letter">b)</span>
+                                <span class="alternative-text">teste</span>
+                            </div>
+                            <div class="alternative">
+                                <span class="alternative-letter">c)</span>
+                                <span class="alternative-text">teste</span>
+                            </div>
+                            <div class="alternative">
+                                <span class="alternative-letter">d)</span>
+                                <span class="alternative-text">teste</span>
+                            </div>
+                            <div class="alternative">
+                                <span class="alternative-letter">e)</span>
+                                <span class="alternative-text">teste</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question-item">
+                        <div class="question-with-image">
+                            <div class="question-content">
+                                <h3 class="question-number">2. Abluebueblueabsdilue?</h3>
+                                <div class="alternatives">
+                                    <div class="alternative">
+                                        <span class="alternative-letter">a)</span>
+                                        <span class="alternative-text">teste</span>
+                                    </div>
+                                    <div class="alternative">
+                                        <span class="alternative-letter">b)</span>
+                                        <span class="alternative-text">teste</span>
+                                    </div>
+                                    <div class="alternative">
+                                        <span class="alternative-letter">c)</span>
+                                        <span class="alternative-text">teste</span>
+                                    </div>
+                                    <div class="alternative">
+                                        <span class="alternative-letter">d)</span>
+                                        <span class="alternative-text">teste</span>
+                                    </div>
+                                    <div class="alternative">
+                                        <span class="alternative-letter">e)</span>
+                                        <span class="alternative-text">teste</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="question-image">
+                                <span class="material-icons">image</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botão Voltar -->
+        <div class="back-action">
+            <a href="montar_prova.html" class="btn btn-back">
+                <span class="material-icons">arrow_back</span>
+                Voltar para edição
+            </a>
+        </div>
+
+        <!-- Ações Inferiores -->
+    <div class="footer-actions">
+            <button class="btn btn-save">
+                <span class="material-icons" style="font-size:16px;">download</span>
+                Salvar
+            </button>
+            <button class="btn btn-pdf">
+                <span class="material-icons" style="font-size:16px;">download</span>
+                Baixar PDF
+            </button>
+        </div>
+    </main>
+
+</body>
+</html>

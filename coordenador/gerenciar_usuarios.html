@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coordenador - Gerenciar Usuários</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body class="coordinator-layout">
+
+    <header class="coordinator-navbar">
+        <h2>Gerenciar Usuários</h2>
+
+        <nav>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="cadastro_questoes.html"><span class="material-icons">description</span> Cadastro de Questão</a>
+                </li>
+                <li class="nav-item">
+                    <a href="montar_prova.html"><span class="material-icons">edit_note</span> Montar Prova</a>
+                </li>
+                <li class="nav-item">
+                    <a href="banco_provas.html"><span class="material-icons">folder_open</span> Banco de Prova</a>
+                </li>
+                <li class="nav-item active">
+                    <a href="gerenciar_usuarios.html"><span class="material-icons">group</span> Gerenciar Usuários</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="user-profile">
+            <img src="../img/user-avatar.jpg" alt="Avatar">
+            <a href="#" class="logout-link">Log-out</a>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="user-section">
+            <div class="admin-header">
+                <a href="criar_usuario.html" class="btn btn-primary btn-new-user">Novo Usuário</a>
+            </div>
+
+            <div class="card user-table-card">
+                <table class="user-table">
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Email</th>
+                        <th>RA</th>
+                        <th>Coordenador</th>
+                        <th>Disciplinas</th>
+                        <th>Cursos</th>
+                        <th>Ativo</th>
+                        <th>Primeiro Acesso</th>
+                        <th>Controles</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>João da Silva</td>
+                        <td>joao.silva@escola.edu.br</td>
+                        <td>123456</td>
+                        <td>NÃO</td>
+                        <td>REDES, SO</td>
+                        <td>ADS, SI</td>
+                        <td>SIM</td>
+                        <td>NÃO</td>
+                        <td class="controls-cell">
+                            <a href="alterar_usuario.html" class="control-edit">Editar</a>
+                            <a href="#" class="control-delete">Excluir</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Maria Souza</td>
+                        <td>maria.souza@escola.edu.br</td>
+                        <td>654321</td>
+                        <td>SIM</td>
+                        <td>ENG SOFT</td>
+                        <td>ADS</td>
+                        <td>SIM</td>
+                        <td>SIM</td>
+                        <td class="controls-cell">
+                            <a href="#" class="control-edit">Editar</a>
+                            <a href="#" class="control-delete">Excluir</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+
+</body>
+</html>

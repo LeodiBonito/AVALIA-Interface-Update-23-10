@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coordenador - Provas do Banco</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body class="coordinator-layout">
+
+    <header class="coordinator-navbar">
+        <h2>Tela Coordenador - Banco de Prova</h2>
+
+        <nav>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="cadastro_questoes.html"><span class="material-icons">description</span> Cadastro de Questão</a>
+                </li>
+                <li class="nav-item">
+                    <a href="montar_prova.html"><span class="material-icons">add</span> Montar Prova</a>
+                </li>
+                <li class="nav-item active">
+                    <a href="#"><span class="material-icons">folder_open</span> Banco de Prova</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gerenciar_questoes.html"><span class="material-icons">search</span> Gerenciar Questões</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gerenciar_usuarios.html"><span class="material-icons">group</span> Gerenciar Usuários</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="user-profile">
+            <img src="../img/user-avatar.jpg" alt="Avatar">
+            <a href="#" class="logout-link">Log-out</a>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="bank-container">
+            <div class="card">
+                <h3 style="margin-bottom: 24px; color: var(--text-dark);">Banco de Provas</h3>
+                
+                <!-- Barra de Pesquisa -->
+                <div class="search-input-container">
+                    <span class="material-icons search-icon">arrow_back</span>
+                    <input type="text" class="form-input" placeholder="Pesquisar questão">
+                    <button class="clear-button">
+                        <span class="material-icons">close</span>
+                    </button>
+                </div>
+
+                <!-- Lista de Provas -->
+                <div class="provas-list">
+                    <div class="prova-item">
+                        <div class="prova-content">
+                            <div class="prova-meta">
+                                <span class="discipline-badge">Sistemas Operacionais</span>
+                            </div>
+                            <p class="prova-text">Como funciona o modelo de arquitetura...</p>
+                        </div>
+                        <div class="prova-actions">
+                            <button class="btn action-btn">
+                                <span class="material-icons">edit</span>
+                                Editar
+                            </button>
+                            <button class="btn action-btn">
+                                <span class="material-icons">delete</span>
+                                Excluir
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="prova-item">
+                        <div class="prova-content">
+                            <div class="prova-meta">
+                                <span class="discipline-badge">Disciplina</span>
+                            </div>
+                            <p class="prova-text">Teste teste teste...</p>
+                        </div>
+                        <div class="prova-actions">
+                            <button class="btn action-btn">
+                                <span class="material-icons">edit</span>
+                                Editar
+                            </button>
+                            <button class="btn action-btn">
+                                <span class="material-icons">delete</span>
+                                Excluir
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="prova-item">
+                        <div class="prova-content">
+                            <div class="prova-meta">
+                                <span class="discipline-badge">Engenharia de Software II</span>
+                            </div>
+                            <p class="prova-text">De acordo com a imagem a seguir, escolha...</p>
+                        </div>
+                        <div class="prova-actions">
+                            <button class="btn action-btn">
+                                <span class="material-icons">edit</span>
+                                Editar
+                            </button>
+                            <button class="btn action-btn">
+                                <span class="material-icons">delete</span>
+                                Excluir
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="prova-item">
+                        <div class="prova-content">
+                            <div class="prova-meta">
+                                <span class="discipline-badge">Banco de dados</span>
+                            </div>
+                            <p class="prova-text">Abluebabluelabuelaslvelu...</p>
+                            <div class="prova-image">
+                                <span class="material-icons">image</span>
+                            </div>
+                        </div>
+                        <div class="prova-actions">
+                            <button class="btn action-btn">
+                                <span class="material-icons">edit</span>
+                                Editar
+                            </button>
+                            <button class="btn action-btn">
+                                <span class="material-icons">delete</span>
+                                Excluir
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
+
+
+
+

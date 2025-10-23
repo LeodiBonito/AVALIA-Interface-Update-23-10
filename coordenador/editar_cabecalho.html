@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coordenador - Editar Cabeçalho</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body class="coordinator-layout">
+
+    <header class="coordinator-navbar">
+        <h2>Tela Coordenador - Montar Prova - Editar cabeçalho</h2>
+
+        <nav>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="cadastro_questoes.html"><span class="material-icons">description</span> Cadastro de Questão</a>
+                </li>
+                <li class="nav-item active">
+                    <a href="#"><span class="material-icons">add</span> Montar Prova</a>
+                </li>
+                <li class="nav-item">
+                    <a href="banco_provas.html"><span class="material-icons">folder_open</span> Banco de Prova</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gerenciar_questoes.html"><span class="material-icons">search</span> Gerenciar Questões</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gerenciar_usuarios.html"><span class="material-icons">group</span> Gerenciar Usuários</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="user-profile">
+            <img src="../img/user-avatar.jpg" alt="Avatar">
+            <a href="#" class="logout-link">Log-out</a>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="header-edit-container">
+            <div class="card header-edit-card">
+                <!-- Seção Esquerda - Formulário -->
+                <div class="form-section">
+                    <h3 class="section-title">Edição de cabeçalho</h3>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Nome do Professor</label>
+                        <div class="input-with-clear">
+                            <input type="text" class="form-input" value="Jadir Custódio Mendonça">
+                            <button class="clear-input-btn">
+                                <span class="material-icons">close</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Nome do Aluno</label>
+                        <div class="input-with-clear">
+                            <input type="text" class="form-input" value="Teste">
+                            <button class="clear-input-btn">
+                                <span class="material-icons">close</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Disciplina</label>
+                        <div class="input-with-clear">
+                            <input type="text" class="form-input" value="Laboratório de Engenharia de Software">
+                            <button class="clear-input-btn">
+                                <span class="material-icons">close</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <a href="montar_prova.html" class="btn btn-back-to-edit">
+                        <span class="material-icons">arrow_back</span>
+                        Voltar para edição
+                    </a>
+                </div>
+
+                <!-- Seção Direita - Calendário -->
+                <div class="calendar-section">
+                    <div class="form-group">
+                        <label class="form-label">Data</label>
+                        <div class="date-input-container">
+                            <input type="text" class="form-input date-input" value="08/05/2025" readonly>
+                            <button class="calendar-toggle-btn">
+                                <span class="material-icons">calendar_today</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Calendário -->
+                    <div class="calendar-widget">
+                        <div class="calendar-header">
+                            <button class="calendar-nav-btn">
+                                <span class="material-icons">chevron_left</span>
+                            </button>
+                            <div class="calendar-month-year">
+                                <span class="calendar-month">Aug</span>
+                                <span class="calendar-year">2025</span>
+                            </div>
+                            <button class="calendar-nav-btn">
+                                <span class="material-icons">chevron_right</span>
+                            </button>
+                        </div>
+
+                        <div class="calendar-weekdays">
+                            <div class="weekday">S</div>
+                            <div class="weekday">M</div>
+                            <div class="weekday">T</div>
+                            <div class="weekday">W</div>
+                            <div class="weekday">T</div>
+                            <div class="weekday">F</div>
+                            <div class="weekday">S</div>
+                        </div>
+
+                        <div class="calendar-days">
+                            <!-- Dias do mês anterior -->
+                            <div class="calendar-day other-month">28</div>
+                            <div class="calendar-day other-month">29</div>
+                            <div class="calendar-day other-month">30</div>
+                            <div class="calendar-day other-month">31</div>
+                            
+                            <!-- Dias do mês atual -->
+                            <div class="calendar-day">1</div>
+                            <div class="calendar-day">2</div>
+                            <div class="calendar-day">3</div>
+                            <div class="calendar-day">4</div>
+                            <div class="calendar-day">5</div>
+                            <div class="calendar-day">6</div>
+                            <div class="calendar-day">7</div>
+                            <div class="calendar-day">8</div>
+                            <div class="calendar-day">9</div>
+                            <div class="calendar-day">10</div>
+                            <div class="calendar-day">11</div>
+                            <div class="calendar-day">12</div>
+                            <div class="calendar-day">13</div>
+                            <div class="calendar-day">14</div>
+                            <div class="calendar-day">15</div>
+                            <div class="calendar-day">16</div>
+                            <div class="calendar-day selected">17</div>
+                            <div class="calendar-day">18</div>
+                            <div class="calendar-day">19</div>
+                            <div class="calendar-day">20</div>
+                            <div class="calendar-day">21</div>
+                            <div class="calendar-day">22</div>
+                            <div class="calendar-day">23</div>
+                            <div class="calendar-day">24</div>
+                            <div class="calendar-day">25</div>
+                            <div class="calendar-day">26</div>
+                            <div class="calendar-day">27</div>
+                            <div class="calendar-day">28</div>
+                            <div class="calendar-day">29</div>
+                            <div class="calendar-day">30</div>
+                            <div class="calendar-day">31</div>
+                            
+                            <!-- Dias do próximo mês -->
+                            <div class="calendar-day other-month">1</div>
+                            <div class="calendar-day other-month">2</div>
+                            <div class="calendar-day other-month">3</div>
+                        </div>
+
+                        <div class="calendar-footer">
+                            <button class="calendar-btn cancel">Cancel</button>
+                            <button class="calendar-btn ok">OK</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ações Inferiores -->
+    <div class="footer-actions">
+            <button class="btn btn-save">
+                <span class="material-icons" style="font-size:16px;">download</span>
+                Salvar
+            </button>
+            <button class="btn btn-pdf">
+                <span class="material-icons" style="font-size:16px;">edit</span>
+                Baixar PDF
+            </button>
+        </div>
+    </main>
+
+</body>
+</html>

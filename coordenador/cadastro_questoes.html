@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coordenador - Cadastro de Questão</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body class="coordinator-layout">
+
+    <header class="coordinator-navbar">
+        <h2>Tela Coordenador - Cadastro de Questão</h2>
+
+        <nav>
+            <ul class="nav-menu">
+                <li class="nav-item active">
+                    <a href="cadastro_questoes.html"><span class="material-icons">description</span> Cadastro de Questão</a>
+                </li>
+                <li class="nav-item">
+                    <a href="montar_prova.html"><span class="material-icons">edit_note</span> Montar Prova</a>
+                </li>
+                <li class="nav-item">
+                    <a href="banco_provas.html"><span class="material-icons">folder_open</span> Banco de Prova</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gerenciar_questoes.html"><span class="material-icons">search</span> Gerenciar Questões</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gerenciar_usuarios.html"><span class="material-icons">group</span> Gerenciar Usuários</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="user-profile">
+            <img src="../img/user-avatar.jpg" alt="Avatar"> 
+            <a href="#" class="logout-link">Log-out</a>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="card question-form-card wide-form">
+            
+            <div class="discipline-selection">
+                <span class="discipline-tag">
+                    Engenharia de Software I 
+                    <span class="material-icons">close</span>
+                </span>
+            </div>
+            
+            <label for="discipline-input" class="discipline-label">Disciplina</label>
+            <div class="form-group discipline-input-group" style="margin-top: 0;">
+                 <input type="text" id="discipline-input" class="form-input" value="Engenharia de Software I">
+            </div>
+
+            <div class="enunciado-section">
+                <p style="margin-bottom: 10px;">Adicione o enunciado da questão:</p>
+                <div class="question-area">
+                    <div class="enunciado-input">
+                        <textarea placeholder="No framework Scrum, quem é responsável por maximizar o valor do produto resultante do trabalho do time?">No framework Scrum, quem é responsável por maximizar o valor do produto resultante do trabalho do time?</textarea>
+                    </div>
+                    <div class="image-placeholder">
+                        <span class="material-icons">add</span>
+                    </div>
+                </div>
+            </div>
+
+            <p style="margin-bottom: 15px; font-weight: 500;">Adicione as alternativas da questão:</p>
+            <ul class="alternatives-list">
+                <li class="alternative-item">a) O Scrum Master</li>
+                <li class="alternative-item">b) O Product Owner (Resposta Correta)</li>
+                <li class="alternative-item">c) O Time de Desenvolvimento</li>
+                <li class="alternative-item">d) O Gerente de Projeto</li>
+                <li class="alternative-item">e) O Cliente</li>
+            </ul>
+
+            <div class="action-footer">
+                <button class="btn btn-save"><span class="material-icons" style="font-size:16px;">save</span> Salvar</button>
+                <button class="btn btn-edit"><span class="material-icons" style="font-size:16px;">edit</span> Editar</button>
+                <button class="btn btn-favorite"><span class="material-icons" style="font-size:16px;">star_border</span> Favoritar</button>
+                <button class="btn btn-delete"><span class="material-icons" style="font-size:16px;">delete</span> Excluir</button>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
